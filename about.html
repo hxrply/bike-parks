@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Bike Park Finder</title>
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand"><span class="brand-mark">⛰</span> BIKE PARK FINDER</div>
+  <nav class="main-nav">
+    <a href="index.html" class="nav-link">Find Parks</a>
+    <a href="shop.html" class="nav-link">Gear Shop</a>
+    <a href="about.html" class="nav-link nav-active">About</a>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <h1>About this site</h1>
+  <p>A work-in-progress directory of mountain bike parks and riding spots, worldwide.</p>
+</section>
+
+<main class="page-content about-content">
+  <section class="about-block">
+    <h2 class="section-title">What this is</h2>
+    <p>Bike Park Finder helps you search from a postcode, town or city and see nearby mountain bike parks — both paid
+      "establishment" bike parks (uplift, lift-access, day passes) and free local riding spots. Paid parks link
+      straight to their official booking site; free spots link to directions and more info. Click a park (on the map
+      or in the list) to see a photo where one's available.</p>
+  </section>
+
+  <section class="about-block">
+    <h2 class="section-title">Data &amp; accuracy</h2>
+    <p>The directory is a hand-seeded starting set, not a live feed — currently 65 parks across 25 countries,
+      spanning the UK, Europe, North &amp; South America, Oceania, Africa and Asia. Details (prices, opening status, trail closures)
+      change often, so always check a park's own website before travelling. Distances shown are straight-line
+      ("as the crow flies"), not driving distance. Photos are freely-licensed images from
+      <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>, credited to their
+      photographer — not every park has a confident match yet, so some show a plain icon instead.</p>
+  </section>
+
+  <section class="about-block">
+    <h2 class="section-title">How it's built</h2>
+    <p>A static site — no account, no backend, no tracking. Locations are searched via
+      <a href="https://postcodes.io" target="_blank" rel="noopener">postcodes.io</a> (UK postcodes) and
+      <a href="https://nominatim.org" target="_blank" rel="noopener">OpenStreetMap Nominatim</a> (worldwide search),
+      with the map rendered by <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a> using
+      <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> tiles.</p>
+  </section>
+
+  <section class="about-block">
+    <h2 class="section-title">What's next</h2>
+    <p>More parks, more countries, better local coverage, and probably a proper "shops near me" feature rather
+      than just a curated links page. This is an early version, built to be iterated on.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>Built as a personal project. Not affiliated with any bike park, resort or retailer listed.</p>
+</footer>
+
+</body>
+</html>

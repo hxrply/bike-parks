@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bike Park Finder — locate MTB parks and trails near you</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand"><span class="brand-mark">⛰</span> BIKE PARK FINDER</div>
+  <nav class="main-nav">
+    <a href="index.html" class="nav-link nav-active">Find Parks</a>
+    <a href="shop.html" class="nav-link">Gear Shop</a>
+    <a href="about.html" class="nav-link">About</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <form id="searchForm" class="search-form" autocomplete="off">
+    <div class="field">
+      <label for="postcodeInput">Postcode, town or city</label>
+      <input id="postcodeInput" type="text" placeholder="e.g. CM3 4AZ, Chelmsford, or Whistler BC" required>
+    </div>
+    <div class="field field-narrow">
+      <label for="radiusSelect">Search radius</label>
+      <select id="radiusSelect">
+        <option value="10">10 miles</option>
+        <option value="25">25 miles</option>
+        <option value="50" selected>50 miles</option>
+        <option value="100">100 miles</option>
+        <option value="250">250 miles</option>
+        <option value="1000">1000 miles</option>
+        <option value="99999">Show all (worldwide)</option>
+      </select>
+    </div>
+    <button type="submit" class="btn btn-primary" id="searchBtn">Search</button>
+  </form>
+  <p class="hero-status" id="heroStatus">Showing every bike park in our worldwide directory. Search a postcode, town or city to sort by distance from you.</p>
+</section>
+
+<main class="results-layout">
+  <aside class="results-panel">
+    <div class="filter-chips" id="filterChips">
+      <button class="chip chip-active" data-filter="all">All</button>
+      <button class="chip" data-filter="paid">Paid / establishment</button>
+      <button class="chip" data-filter="free">Free / local</button>
+    </div>
+    <div class="results-list" id="resultsList">
+      <p class="loading" id="loadingMsg">Loading bike parks…</p>
+    </div>
+  </aside>
+
+  <div class="map-wrap">
+    <div id="map"></div>
+    <div class="map-legend">
+      <span><i class="dot dot-paid"></i> Paid / establishment</span>
+      <span><i class="dot dot-free"></i> Free / local</span>
+      <span><i class="dot dot-you"></i> You</span>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <p>
+    Distances are approximate (straight-line). Locations are found via
+    <a href="https://postcodes.io" target="_blank" rel="noopener">postcodes.io</a> (UK postcodes) and
+    <a href="https://nominatim.org" target="_blank" rel="noopener">OpenStreetMap Nominatim</a> (worldwide search). Map data &copy;
+    <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors,
+    rendered with <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>.
+    This is an early, hand-seeded directory — expect gaps and let us know what's missing.
+  </p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>

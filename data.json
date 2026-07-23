@@ -1,0 +1,1145 @@
+[
+  {
+    "id": "twisted-oaks",
+    "name": "Twisted Oaks Bike Park and Trails",
+    "type": "paid",
+    "country": "United Kingdom",
+    "address": "Brightwell Rd, Brightwell, Ipswich, Suffolk",
+    "lat": 52.037549,
+    "lng": 1.276908,
+    "website": "https://twistedoaks.co.uk/",
+    "description": "Suffolk's largest dedicated bike park — pump tracks, jump lines and graded trails for all abilities. Day passes and memberships bookable online.",
+    "tags": [
+      "jumps",
+      "pump track",
+      "all abilities"
+    ]
+  },
+  {
+    "id": "bikepark-wales",
+    "name": "BikePark Wales",
+    "type": "paid",
+    "country": "United Kingdom",
+    "address": "Gethin Woodland Centre, Abercanaid, Merthyr Tydfil, Wales",
+    "lat": 51.721493,
+    "lng": -3.376906,
+    "website": "https://www.bikeparkwales.com/",
+    "description": "The UK's biggest gravity mountain bike park — over 50 graded trails, minibus uplift, bike shop and café.",
+    "tags": [
+      "uplift",
+      "downhill",
+      "beginner-friendly"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Bikepark_Wales_%28geograph_7037561%29.jpg/960px-Bikepark_Wales_%28geograph_7037561%29.jpg",
+    "imageCredit": "Alan Hughes",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Bikepark_Wales_(geograph_7037561).jpg"
+  },
+  {
+    "id": "chicksands",
+    "name": "Chicksands Bike Park",
+    "type": "paid",
+    "country": "United Kingdom",
+    "address": "Rowney Warren, Chicksands, Bedfordshire",
+    "lat": 52.047902,
+    "lng": -0.364645,
+    "website": "https://chicksandsbikepark.co.uk/",
+    "description": "Purpose-built trail centre with graded singletrack, jumps and a skills area. Day passes on site; weekend riding needs booking ahead.",
+    "tags": [
+      "singletrack",
+      "skills area"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Track_in_Chicksands_Bike_Park%2C_Southill_-_geograph.org.uk_-_5333695.jpg/960px-Track_in_Chicksands_Bike_Park%2C_Southill_-_geograph.org.uk_-_5333695.jpg",
+    "imageCredit": "Humphrey Bolton",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Track_in_Chicksands_Bike_Park,_Southill_-_geograph.org.uk_-_5333695.jpg"
+  },
+  {
+    "id": "aston-hill",
+    "name": "Aston Hill Bike Park",
+    "type": "paid",
+    "country": "United Kingdom",
+    "address": "Wendover Woods, Aston Hill, Buckinghamshire",
+    "lat": 51.782022,
+    "lng": -0.707572,
+    "website": "https://astonhill.co.uk/",
+    "description": "Iconic Chilterns gravity park, currently being rebuilt in phases — check the website for which trails and day passes are currently open.",
+    "status": "Reopening in phases",
+    "tags": [
+      "downhill",
+      "gravity"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Trees_hide_the_view_over_Aylesbury_Vale_from_Aston_Hill_-_geograph.org.uk_-_1542688.jpg",
+    "imageCredit": "Chris Reynolds",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Trees_hide_the_view_over_Aylesbury_Vale_from_Aston_Hill_-_geograph.org.uk_-_1542688.jpg"
+  },
+  {
+    "id": "gawton",
+    "name": "Gawton Gravity Hub",
+    "type": "paid",
+    "country": "United Kingdom",
+    "address": "Maddacleave Wood, Tavistock, Devon",
+    "lat": 50.50698,
+    "lng": -4.170082,
+    "website": "https://gawtongravityhub.com/",
+    "description": "Nine gravity-fed downhill tracks in the Tamar Valley, with a bookable uplift service.",
+    "tags": [
+      "uplift",
+      "downhill"
+    ]
+  },
+  {
+    "id": "nevis-range",
+    "name": "Nevis Range Mountain Bike Trails",
+    "type": "paid",
+    "country": "United Kingdom",
+    "address": "Torlundy, Fort William, Scotland",
+    "lat": 56.839559,
+    "lng": -5.058006,
+    "website": "https://www.nevisrange.co.uk/activities/bike/",
+    "description": "Home of the UK's only gondola-uplift downhill trails, including the legendary World Cup Trail. Over 60km of terrain plus bike shop and hire at the base.",
+    "tags": [
+      "gondola uplift",
+      "downhill",
+      "World Cup"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Finish_of_the_mountain_biking_track%2C_Nevis_Range_-_geograph.org.uk_-_3070162.jpg/960px-Finish_of_the_mountain_biking_track%2C_Nevis_Range_-_geograph.org.uk_-_3070162.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Finish_of_the_mountain_biking_track,_Nevis_Range_-_geograph.org.uk_-_3070162.jpg",
+    "imageCredit": "Gareth James"
+  },
+  {
+    "id": "antur-stiniog",
+    "name": "Antur Stiniog",
+    "type": "paid",
+    "country": "United Kingdom",
+    "address": "Blaenau Ffestiniog, Eryri (Snowdonia), Wales",
+    "lat": 53.006396,
+    "lng": -3.941254,
+    "website": "https://www.anturstiniog.com/",
+    "description": "Community-run, uplift-only gravity park in Eryri (Snowdonia) with 14 gravity trails from blue to black, plus bike hire and an on-site café.",
+    "tags": [
+      "uplift",
+      "downhill",
+      "not-for-profit"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Royal_Air_Force_Cycling_Association_Downhill_Coaching_Event_At_Antur_Stiniog_By_Sgt_M_Moore_MOD_45155917.jpg/960px-Royal_Air_Force_Cycling_Association_Downhill_Coaching_Event_At_Antur_Stiniog_By_Sgt_M_Moore_MOD_45155917.jpg",
+    "imageCredit": "Sergeant (Sgt) Mitch Moore.",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Royal_Air_Force_Cycling_Association_Downhill_Coaching_Event_At_Antur_Stiniog_By_Sgt_M_Moore_MOD_45155917.jpg"
+  },
+  {
+    "id": "danbury-common",
+    "name": "Danbury Common",
+    "type": "free",
+    "country": "United Kingdom",
+    "address": "Danbury Common, Danbury, Essex",
+    "lat": 51.712908,
+    "lng": 0.57361,
+    "website": "https://www.nationaltrust.org.uk/danbury-commons-and-blakes-wood",
+    "description": "National Trust heath and woodland with long-tolerated freeride jumps and flowy natural singletrack. No facilities on site — please ride respectfully and leave no trace.",
+    "tags": [
+      "natural trails",
+      "jumps",
+      "free access"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Danbury_Common_-_geograph.org.uk_-_1282346.jpg",
+    "imageCredit": "Glyn Baker",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Danbury_Common_-_geograph.org.uk_-_1282346.jpg"
+  },
+  {
+    "id": "hadleigh-park",
+    "name": "Hadleigh Park (Olympic MTB Course)",
+    "type": "free",
+    "country": "United Kingdom",
+    "address": "Chapel Lane, Hadleigh, Essex",
+    "lat": 51.55304,
+    "lng": 0.599313,
+    "website": "https://hadleighparkcycles.co.uk/",
+    "description": "The London 2012 Olympic cross-country course, split into free-to-ride Blue, Red and Black graded trails. Café, pump track and bike hire on site.",
+    "tags": [
+      "XC",
+      "graded trails",
+      "pump track"
+    ]
+  },
+  {
+    "id": "thetford-high-lodge",
+    "name": "Thetford Forest — High Lodge",
+    "type": "free",
+    "country": "United Kingdom",
+    "address": "High Lodge, Thetford Forest, Brandon",
+    "lat": 52.434416,
+    "lng": 0.663139,
+    "website": "https://www.forestryengland.uk/high-lodge",
+    "description": "Waymarked family and XC trails through Thetford Forest, plus cycle hire and a café at High Lodge.",
+    "tags": [
+      "waymarked",
+      "family-friendly",
+      "XC"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Toll_road_to_High_Lodge_Forest_Centre_-_geograph.org.uk_-_512972.jpg",
+    "imageCredit": "Bob Jones",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Toll_road_to_High_Lodge_Forest_Centre_-_geograph.org.uk_-_512972.jpg"
+  },
+  {
+    "id": "cannock-chase",
+    "name": "Cannock Chase — Birches Valley",
+    "type": "free",
+    "country": "United Kingdom",
+    "address": "Birches Valley Forest Centre, Rugeley, Staffordshire",
+    "lat": 52.750892,
+    "lng": -1.975137,
+    "website": "https://chasetrails.co.uk/",
+    "description": "Waymarked singletrack trails through the Cannock Chase AONB, maintained by the local Chase Trails volunteer group.",
+    "tags": [
+      "waymarked",
+      "singletrack"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Cannock_Chase_-_Silver_birches_in_Sherbrook_Valley_-_geograph.org.uk_-_2054277.jpg",
+    "imageCredit": "John M",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Cannock_Chase_-_Silver_birches_in_Sherbrook_Valley_-_geograph.org.uk_-_2054277.jpg"
+  },
+  {
+    "id": "forest-of-dean",
+    "name": "Forest of Dean Cycle Centre — Cannop",
+    "type": "free",
+    "country": "United Kingdom",
+    "address": "Cannop Valley, Coleford, Gloucestershire",
+    "lat": 51.808292,
+    "lng": -2.568218,
+    "website": "https://www.fodmtb.com/",
+    "description": "Family trails and dedicated singletrack/gravity riding through the Forest of Dean, with cycle hire on site.",
+    "tags": [
+      "family-friendly",
+      "singletrack"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Cannop_Cycle_Centre_and_cycle_bridge_-_geograph.org.uk_-_3618062.jpg/960px-Cannop_Cycle_Centre_and_cycle_bridge_-_geograph.org.uk_-_3618062.jpg",
+    "imageCredit": "David Smith",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Cannop_Cycle_Centre_and_cycle_bridge_-_geograph.org.uk_-_3618062.jpg"
+  },
+  {
+    "id": "swinley-forest",
+    "name": "Swinley Forest",
+    "type": "free",
+    "country": "United Kingdom",
+    "address": "The Lookout, Nine Mile Ride, Bracknell",
+    "lat": 51.387303,
+    "lng": -0.74171,
+    "website": "https://swinleybikehub.com/",
+    "description": "24km of graded green/blue/red stacked-loop trails just outside Bracknell, maintained by Swinley Bike Hub volunteers.",
+    "tags": [
+      "stacked loops",
+      "waymarked"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Picnic_and_play_area%2C_Swinley_Forest%2C_Bracknell_-_geograph.org.uk_-_729308.jpg",
+    "imageCredit": "David Hawgood",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Picnic_and_play_area,_Swinley_Forest,_Bracknell_-_geograph.org.uk_-_729308.jpg"
+  },
+  {
+    "id": "coed-y-brenin",
+    "name": "Coed y Brenin Forest Park",
+    "type": "free",
+    "country": "United Kingdom",
+    "address": "Ganllwyd, Dolgellau, Eryri (Snowdonia), Wales",
+    "lat": 52.792653,
+    "lng": -3.737267,
+    "website": "https://www.beicsbrenin.co.uk/trails/",
+    "description": "The UK's original waymarked MTB trail centre — miles of free-to-ride singletrack for all abilities through Snowdonia forest. Only the car park is charged.",
+    "tags": [
+      "waymarked",
+      "family-friendly",
+      "free access"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/The_path_linking_the_car_park_at_Y_Ganllwyd_with_the_Coed_y_Brenin_Forest_-_geograph.org.uk_-_489025.jpg",
+    "imageCredit": "Eric Jones",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:The_path_linking_the_car_park_at_Y_Ganllwyd_with_the_Coed_y_Brenin_Forest_-_geograph.org.uk_-_489025.jpg"
+  },
+  {
+    "id": "whistler",
+    "name": "Whistler Mountain Bike Park",
+    "type": "paid",
+    "country": "Canada",
+    "address": "Whistler, British Columbia",
+    "lat": 50.081447,
+    "lng": -122.963435,
+    "website": "https://www.whistlerblackcomb.com/explore-the-resort/activities-and-events/whistler-mountain-bike-park/whistler-mountain-bike-park.aspx",
+    "description": "The original lift-access bike park and still the benchmark — over 80km of trails across multiple zones, from flowy A-Line to the infamous Dirt Merchant.",
+    "tags": [
+      "lift access",
+      "downhill",
+      "world-famous"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Whistler_Mountain_Bike_Park_slopestyle_course.jpg/960px-Whistler_Mountain_Bike_Park_slopestyle_course.jpg",
+    "imageCredit": "Roy and Susan",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Whistler_Mountain_Bike_Park_slopestyle_course.jpg"
+  },
+  {
+    "id": "squamish",
+    "name": "Squamish Trail Network",
+    "type": "free",
+    "country": "Canada",
+    "address": "Squamish, British Columbia",
+    "lat": 49.698074,
+    "lng": -123.155861,
+    "website": "https://www.sorca.ca/about-our-trails",
+    "description": "One of the world's best free-riding towns — 300km+ of natural trails across Diamond Head, Alice Lake, Valleycliffe and Brackendale, maintained by SORCA volunteers.",
+    "tags": [
+      "natural trails",
+      "free access",
+      "volunteer-maintained"
+    ]
+  },
+  {
+    "id": "morzine",
+    "name": "Bike Park Morzine (Portes du Soleil)",
+    "type": "paid",
+    "country": "France",
+    "address": "Morzine, Haute-Savoie",
+    "lat": 46.179956,
+    "lng": 6.709106,
+    "website": "https://en.portesdusoleil.com/in-summer/our-5-bikeparks/bikepark-morzine/",
+    "description": "Part of the Portes du Soleil, Europe's largest lift-served mountain bike area with 650km+ of trails across six linked bike parks.",
+    "tags": [
+      "lift access",
+      "Alps",
+      "enduro"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Gal_Hasson_Morzine_2019.jpg/960px-Gal_Hasson_Morzine_2019.jpg",
+    "imageCredit": "Manoritay",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Gal_Hasson_Morzine_2019.jpg"
+  },
+  {
+    "id": "verbier",
+    "name": "Verbier Bike Park",
+    "type": "paid",
+    "country": "Switzerland",
+    "address": "Verbier, Valais",
+    "lat": 46.096101,
+    "lng": 7.228677,
+    "website": "https://www.verbierbikepark.ch/",
+    "description": "19km of chairlift-accessed trails in the Swiss Alps, graded from green to black, with rental and guiding available locally.",
+    "tags": [
+      "lift access",
+      "Alps"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Biking_in_Verbier%2C_Switzerland_-_4912558794.jpg/960px-Biking_in_Verbier%2C_Switzerland_-_4912558794.jpg",
+    "imageCredit": "/kallu",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Biking_in_Verbier,_Switzerland_-_4912558794.jpg"
+  },
+  {
+    "id": "finale-ligure",
+    "name": "Finale Ligure Trail Network",
+    "type": "free",
+    "country": "Italy",
+    "address": "Finale Ligure, Savona",
+    "lat": 44.169147,
+    "lng": 8.343592,
+    "website": "https://www.finaleoutdoor.com/en/bike",
+    "description": "A sprawling, mostly natural trail network above the Ligurian coast — 200+ marked trails from beech forest to sea views. Open access, with local guides and shuttles available for a fee.",
+    "tags": [
+      "natural trails",
+      "enduro",
+      "free access"
+    ]
+  },
+  {
+    "id": "vallnord",
+    "name": "Bike Park Pal Arinsal (Vallnord)",
+    "type": "paid",
+    "country": "Andorra",
+    "address": "La Massana",
+    "lat": 42.552408,
+    "lng": 1.449583,
+    "website": "https://www.palarinsal.com/en/bike-park",
+    "description": "Cable-car accessed bike park in the Pyrenees with up to 60km of trails across enduro, downhill, four-cross and a pump track. Regular UCI World Cup host.",
+    "tags": [
+      "lift access",
+      "World Cup",
+      "Pyrenees"
+    ]
+  },
+  {
+    "id": "northstar",
+    "name": "Northstar California Bike Park",
+    "type": "paid",
+    "country": "United States",
+    "address": "Truckee, California",
+    "lat": 39.291674,
+    "lng": -120.115884,
+    "website": "https://www.northstarcalifornia.com/explore-the-resort/about-the-resort/summer-arrival.aspx",
+    "description": "Northern California's largest lift-served bike park near Lake Tahoe, with terrain from flowing beginner trails to technical black descents.",
+    "tags": [
+      "lift access",
+      "downhill"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Kirkwood_Mountain_Resort%2C_Kirkwood%2C_California_%2821385611049%29.jpg/960px-Kirkwood_Mountain_Resort%2C_Kirkwood%2C_California_%2821385611049%29.jpg",
+    "imageCredit": "Ken Lund from Reno, Nevada, USA",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kirkwood_Mountain_Resort,_Kirkwood,_California_(21385611049).jpg"
+  },
+  {
+    "id": "trestle",
+    "name": "Trestle Bike Park",
+    "type": "paid",
+    "country": "United States",
+    "address": "Winter Park, Colorado",
+    "lat": 39.871614,
+    "lng": -105.782709,
+    "website": "https://www.trestlebikepark.com/",
+    "description": "The largest full-service downhill bike park in the US, with 40+ miles of lift-served trails and one of the biggest rental fleets in North America.",
+    "tags": [
+      "lift access",
+      "downhill"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Downtown_Winter_Park%2C_Colorado_2005.jpg/960px-Downtown_Winter_Park%2C_Colorado_2005.jpg",
+    "imageCredit": "Darkshark0159 at English Wikipedia",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Downtown_Winter_Park,_Colorado_2005.jpg"
+  },
+  {
+    "id": "snowshoe",
+    "name": "Snowshoe Bike Park",
+    "type": "paid",
+    "country": "United States",
+    "address": "Snowshoe, West Virginia",
+    "lat": 38.412824,
+    "lng": -79.996442,
+    "website": "https://www.snowshoemtn.com/things-to-do/activities/snowshoe-bike-park",
+    "description": "One of the largest trail systems in the eastern US and a certified IMBA Ride Center, with 40+ trails and two high-speed chairlifts.",
+    "tags": [
+      "lift access",
+      "IMBA ride center"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Martina_Berta_2023_Snowshoe_World_Series.jpg/960px-Martina_Berta_2023_Snowshoe_World_Series.jpg",
+    "imageCredit": "Stephen LaBonte",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Martina_Berta_2023_Snowshoe_World_Series.jpg"
+  },
+  {
+    "id": "highland",
+    "name": "Highland Mountain Bike Park",
+    "type": "paid",
+    "country": "United States",
+    "address": "Northfield, New Hampshire",
+    "lat": 43.402122,
+    "lng": -71.55145,
+    "website": "https://highlandmountain.com/",
+    "description": "One of the world's only mountains entirely dedicated to lift-access biking, with an indoor training facility and a huge bag jump.",
+    "tags": [
+      "lift access",
+      "coaching"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Big_Highland_Air_%2825425915%29.jpeg",
+    "imageCredit": "Damon Bates",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Big_Highland_Air_(25425915).jpeg"
+  },
+  {
+    "id": "windrock",
+    "name": "Windrock Bike Park",
+    "type": "paid",
+    "country": "United States",
+    "address": "Oliver Springs, Tennessee",
+    "lat": 36.085759,
+    "lng": -84.330602,
+    "website": "https://windrockbikepark.com/",
+    "description": "A huge shuttle-served downhill bike park in the Cumberland Mountains, spanning over 1,000 acres of trail.",
+    "tags": [
+      "shuttle uplift",
+      "downhill"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Henri_Kiefer_2025_Windrock.jpg/960px-Henri_Kiefer_2025_Windrock.jpg",
+    "imageCredit": "Stephen LaBonte",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Henri_Kiefer_2025_Windrock.jpg"
+  },
+  {
+    "id": "angel-fire",
+    "name": "Angel Fire Bike Park",
+    "type": "paid",
+    "country": "United States",
+    "address": "Angel Fire, New Mexico",
+    "lat": 36.380302,
+    "lng": -105.243186,
+    "website": "https://www.angelfireresort.com/activities/summer-activities/bike-park/",
+    "description": "The largest bike park in the Rockies, with chairlift-served terrain for downhill, cross-country and all-mountain riding.",
+    "tags": [
+      "lift access",
+      "downhill",
+      "XC"
+    ]
+  },
+  {
+    "id": "rotorua",
+    "name": "Skyline Rotorua Gravity Park",
+    "type": "paid",
+    "country": "New Zealand",
+    "address": "Fairy Springs Road, Rotorua",
+    "lat": -38.112837,
+    "lng": 176.215599,
+    "website": "https://rotorua.skyline.co.nz/things-to-do/mountain-bike-park-rotorua/",
+    "description": "Gondola-assisted downhill park in the Whakarewarewa Forest and home of the Crankworx Rotorua festival — 12km of graded gravity trails.",
+    "status": "Bike park operations are scheduled to close March 2027 — check current status before visiting",
+    "tags": [
+      "gondola uplift",
+      "downhill",
+      "Crankworx"
+    ]
+  },
+  {
+    "id": "queenstown",
+    "name": "Skyline Queenstown Bike Park",
+    "type": "paid",
+    "country": "New Zealand",
+    "address": "Brecon Street, Queenstown",
+    "lat": -45.026415,
+    "lng": 168.649602,
+    "website": "https://queenstown.skyline.co.nz/things-to-do/mountain-bike-uplift/",
+    "description": "The Southern Hemisphere's first gondola-assisted bike uplift, with 30+ graded trails above Queenstown.",
+    "tags": [
+      "gondola uplift",
+      "downhill"
+    ]
+  },
+  {
+    "id": "thredbo",
+    "name": "Thredbo Mountain Bike Park",
+    "type": "paid",
+    "country": "Australia",
+    "address": "Thredbo, New South Wales",
+    "lat": -36.504775,
+    "lng": 148.305709,
+    "website": "https://www.thredbo.com.au/activities/biking/",
+    "description": "Australia's premier lift-accessed bike park in the Snowy Mountains, with 40km+ of gravity trails and two pump tracks.",
+    "tags": [
+      "lift access",
+      "downhill"
+    ]
+  },
+  {
+    "id": "mount-buller",
+    "name": "Mt Buller Bike Park",
+    "type": "paid",
+    "country": "Australia",
+    "address": "Mount Buller, Victoria",
+    "lat": -37.269462,
+    "lng": 146.400869,
+    "website": "https://www.mtbuller.com.au/summer/things-to-do/activity/mt-buller-bike-park",
+    "description": "Australia's only IMBA Ride Centre, with 100km of shuttled gravity trails and the country's first flow trail.",
+    "tags": [
+      "shuttle uplift",
+      "IMBA ride center"
+    ]
+  },
+  {
+    "id": "wolwespruit",
+    "name": "Wolwespruit Bike & Trail Park",
+    "type": "paid",
+    "country": "South Africa",
+    "address": "Erasmuskloof, Pretoria",
+    "lat": -25.815556,
+    "lng": 28.2725,
+    "website": "https://wolwespruit.co.za/",
+    "description": "23km of hand-built singletrack for all levels — one of South Africa's most popular purpose-built trail parks.",
+    "tags": [
+      "singletrack",
+      "all abilities"
+    ]
+  },
+  {
+    "id": "cerro-catedral",
+    "name": "Cerro Catedral Bike Park",
+    "type": "paid",
+    "country": "Argentina",
+    "address": "San Carlos de Bariloche, Río Negro",
+    "lat": -41.166895,
+    "lng": -71.464267,
+    "website": "https://www.barilocheturismo.gob.ar/en/mountain-bike",
+    "description": "Chairlift-accessed downhill and enduro trails above Bariloche in Argentine Patagonia, including a four-cross circuit.",
+    "status": "Trail upkeep varies year to year — check current conditions locally before visiting",
+    "tags": [
+      "lift access",
+      "Patagonia",
+      "downhill"
+    ]
+  },
+  {
+    "id": "fujimi-panorama",
+    "name": "Fujimi Panorama Bike Park",
+    "type": "paid",
+    "country": "Japan",
+    "address": "Fujimi, Nagano",
+    "lat": 35.909176,
+    "lng": 138.188251,
+    "website": "https://www.fujimipanorama.com/mtb/en/",
+    "description": "One of Japan's largest mountain bike parks — a gondola runs to the 1,780m summit, feeding downhill courses for beginners through to advanced riders.",
+    "tags": [
+      "gondola uplift",
+      "downhill"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/FujimiPanoramaNighter.jpg/960px-FujimiPanoramaNighter.jpg",
+    "imageCredit": "苗場山",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:FujimiPanoramaNighter.jpg"
+  },
+  {
+    "id": "glentress-forest",
+    "name": "Glentress Forest",
+    "type": "free",
+    "country": "United Kingdom",
+    "address": "Peebles, Scottish Borders, Scotland",
+    "lat": 55.645185,
+    "lng": -3.138294,
+    "website": "https://forestryandland.gov.scot/visit/destinations/glentress/bike",
+    "description": "One of Scotland's original 7stanes trail centres — waymarked green through black routes plus a dedicated freeride park, with a cafe and bike hire at the base.",
+    "tags": [
+      "waymarked",
+      "7stanes",
+      "free access"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Glentress.jpg/960px-Glentress.jpg",
+    "imageCredit": "Estrnc",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Glentress.jpg"
+  },
+  {
+    "id": "dalby-forest",
+    "name": "Dalby Forest",
+    "type": "free",
+    "country": "United Kingdom",
+    "address": "Low Dalby, Pickering, North Yorkshire",
+    "lat": 54.280825,
+    "lng": -0.6882939,
+    "website": "https://www.forestryengland.uk/dalby-forest/cycling-and-mountain-biking-trails",
+    "description": "8,000 acres of North York Moors forest with graded trails up to the demanding World Cup black route, plus a dedicated cycle hub.",
+    "tags": [
+      "waymarked",
+      "XC",
+      "family-friendly"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Forestry_track_in_the_middle_of_Dalby_Forest_-_geograph.org.uk_-_290425.jpg",
+    "imageCredit": "Phil Catterall",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Forestry_track_in_the_middle_of_Dalby_Forest_-_geograph.org.uk_-_290425.jpg"
+  },
+  {
+    "id": "gisburn-forest",
+    "name": "Gisburn Forest",
+    "type": "free",
+    "country": "United Kingdom",
+    "address": "Tosside, Ribble Valley, Lancashire",
+    "lat": 54.0029194,
+    "lng": -2.3662105,
+    "website": "https://www.forestryengland.uk/gisburn-forest-and-stocks/cycling-and-mountain-biking-trails-gisburn",
+    "description": "Lancashire's largest forest, with 16km of waymarked singletrack and forest road — free to ride, with a small parking charge.",
+    "tags": [
+      "waymarked",
+      "singletrack",
+      "free access"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Gisburn_Forest_-_geograph.org.uk_-_21109.jpg",
+    "imageCredit": "andy",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Gisburn_Forest_-_geograph.org.uk_-_21109.jpg"
+  },
+  {
+    "id": "cwmcarn",
+    "name": "Cwmcarn Forest (Twrch Trail)",
+    "type": "free",
+    "country": "United Kingdom",
+    "address": "Crosskeys, Caerphilly, Wales",
+    "lat": 51.6451336,
+    "lng": -3.0873085,
+    "website": "https://www.cwmcarnforest.co.uk/en/activities/mountain-biking-at-cwmcarn/",
+    "description": "Home of the legendary Twrch Trail — 15.5km of red-graded singletrack through the Ebbw valley with views over the Bristol Channel.",
+    "tags": [
+      "singletrack",
+      "red trail",
+      "free access"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Twrch_mountain_bike_trail%2C_Cwmcarn_Forest_-_geograph.org.uk_-_5331953.jpg/960px-Twrch_mountain_bike_trail%2C_Cwmcarn_Forest_-_geograph.org.uk_-_5331953.jpg",
+    "imageCredit": "M J Roscoe",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Twrch_mountain_bike_trail,_Cwmcarn_Forest_-_geograph.org.uk_-_5331953.jpg"
+  },
+  {
+    "id": "nant-yr-arian",
+    "name": "Bwlch Nant yr Arian",
+    "type": "free",
+    "country": "United Kingdom",
+    "address": "Aberystwyth, Ceredigion, Wales",
+    "lat": 52.4152253,
+    "lng": -3.885717,
+    "website": "https://naturalresources.wales/bwlchnantyrarian",
+    "description": "Natural Resources Wales trail centre with graded routes up to the challenging black Syfydrin trail, overlooking a red kite feeding station.",
+    "tags": [
+      "waymarked",
+      "red kites",
+      "free access"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Milvus_milvus%2C_Bwlch_Nant-yr-Arian_1.jpg/960px-Milvus_milvus%2C_Bwlch_Nant-yr-Arian_1.jpg",
+    "imageCredit": "Hannah  Gilbert",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Milvus_milvus,_Bwlch_Nant-yr-Arian_1.jpg"
+  },
+  {
+    "id": "hamsterley-forest",
+    "name": "Hamsterley Forest",
+    "type": "free",
+    "country": "United Kingdom",
+    "address": "Bishop Auckland, County Durham",
+    "lat": 54.6586053,
+    "lng": -1.9508921,
+    "website": "https://www.forestryengland.uk/hamsterley-forest/cycling-and-mountain-biking-trails-hamsterley-forest",
+    "description": "40 miles of waymarked trails through 2,000 hectares of forest, including a skills loop and a separate downhill area.",
+    "tags": [
+      "waymarked",
+      "XC",
+      "skills area"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Ford_in_Hamsterley_Forest_-_geograph.org.uk_-_3896537.jpg/960px-Ford_in_Hamsterley_Forest_-_geograph.org.uk_-_3896537.jpg",
+    "imageCredit": "John Walton",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Ford_in_Hamsterley_Forest_-_geograph.org.uk_-_3896537.jpg"
+  },
+  {
+    "id": "grizedale-forest",
+    "name": "Grizedale Forest",
+    "type": "free",
+    "country": "United Kingdom",
+    "address": "Hawkshead, Lake District, Cumbria",
+    "lat": 54.3455063,
+    "lng": -3.0383428,
+    "website": "https://www.forestryengland.uk/grizedale/cycling-and-mountain-biking-trails-grizedale",
+    "description": "Lake District trail centre known for the technical North Face and Black trails, with sweeping views over Coniston Water.",
+    "tags": [
+      "singletrack",
+      "technical",
+      "free access"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Memorial_in_Grizedale_Forest_-_geograph.org.uk_-_3514339.jpg",
+    "imageCredit": "Karl and Ali",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Memorial_in_Grizedale_Forest_-_geograph.org.uk_-_3514339.jpg"
+  },
+  {
+    "id": "sherwood-pines",
+    "name": "Sherwood Pines",
+    "type": "free",
+    "country": "United Kingdom",
+    "address": "Nottinghamshire",
+    "lat": 53.1682004,
+    "lng": -1.0815876,
+    "website": "https://www.forestryengland.uk/sherwood-pines/cycling-and-mountain-biking-trails-sherwood-pines",
+    "description": "The largest publicly accessible forest in the East Midlands, with graded trails from an easy family loop up to red singletrack and a small bike park.",
+    "tags": [
+      "family-friendly",
+      "waymarked",
+      "free access"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Sherwood_Pines_Forest_Park_-_geograph.org.uk_-_17385.jpg",
+    "imageCredit": "Lynne Kirton",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Sherwood_Pines_Forest_Park_-_geograph.org.uk_-_17385.jpg"
+  },
+  {
+    "id": "ashton-court",
+    "name": "Ashton Court Estate",
+    "type": "free",
+    "country": "United Kingdom",
+    "address": "Bristol",
+    "lat": 51.453025,
+    "lng": -2.639941,
+    "website": "https://www.bristol.gov.uk/residents/museums-parks-sports-and-culture/sports-and-fitness/mountain-biking",
+    "description": "Bristol's local riding spot — the Nova and Super Nova purpose-built trails are free to ride, all year round, minutes from the city centre.",
+    "tags": [
+      "urban",
+      "free access",
+      "all abilities"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Ashton_Court_Estate%2C_Bristol_-_geograph.org.uk_-_1599695.jpg",
+    "imageCredit": "Anthony O'Neil",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Ashton_Court_Estate,_Bristol_-_geograph.org.uk_-_1599695.jpg"
+  },
+  {
+    "id": "whakarewarewa",
+    "name": "Whakarewarewa Forest (The Redwoods)",
+    "type": "free",
+    "country": "New Zealand",
+    "address": "Rotorua",
+    "lat": -38.1961025,
+    "lng": 176.2854193,
+    "website": "https://redwoods.co.nz/bike/",
+    "description": "150km+ of purpose-built trails through towering redwoods, free to ride, right on the edge of Rotorua — one of the world's great free trail networks.",
+    "tags": [
+      "natural trails",
+      "free access",
+      "huge network"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Redwoods_Forest_Rotorua_12.jpg/960px-Redwoods_Forest_Rotorua_12.jpg",
+    "imageCredit": "Panamitsu",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Redwoods_Forest_Rotorua_12.jpg"
+  },
+  {
+    "id": "north-shore-vancouver",
+    "name": "North Shore (Mt Fromme & Mt Seymour)",
+    "type": "free",
+    "country": "Canada",
+    "address": "North Vancouver, British Columbia",
+    "lat": 49.3832479,
+    "lng": -123.0559488,
+    "website": "https://nsmba.ca/trails/",
+    "description": "The birthplace of North Shore-style riding — legendary technical singletrack and wooden ladder bridges through the forest, maintained by NSMBA volunteers.",
+    "tags": [
+      "natural trails",
+      "technical",
+      "volunteer-maintained"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Mt_Fromme_-_Roadside_Attraction_trail_01.jpg/960px-Mt_Fromme_-_Roadside_Attraction_trail_01.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mt_Fromme_-_Roadside_Attraction_trail_01.jpg",
+    "imageCredit": "Shaundd"
+  },
+  {
+    "id": "moab",
+    "name": "Moab Trails (Navajo Rocks & Klondike Bluffs)",
+    "type": "free",
+    "country": "United States",
+    "address": "Moab, Utah",
+    "lat": 38.5738096,
+    "lng": -109.546214,
+    "website": "https://www.moabmba.com/trails",
+    "description": "World-famous slickrock and desert singletrack across BLM land — Navajo Rocks and Klondike Bluffs are free to ride, with just a small trailhead parking fee.",
+    "tags": [
+      "slickrock",
+      "desert",
+      "free access"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/A283%2C_Slickrock_Bike_Trail%2C_Moab%2C_Utah%2C_USA%2C_2008.JPG/960px-A283%2C_Slickrock_Bike_Trail%2C_Moab%2C_Utah%2C_USA%2C_2008.JPG",
+    "imageCredit": "Brian W. Schaller",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:A283,_Slickrock_Bike_Trail,_Moab,_Utah,_USA,_2008.JPG"
+  },
+  {
+    "id": "winterberg",
+    "name": "Bikepark Winterberg",
+    "type": "paid",
+    "country": "Germany",
+    "address": "Winterberg, North Rhine-Westphalia",
+    "lat": 51.1933391,
+    "lng": 8.5334064,
+    "website": "https://www.bikepark-winterberg.de/de/informationen.html",
+    "description": "Germany's most-visited bike park — 18 trails over 20km, home of the iXS Dirt Masters festival and a huge slopestyle area.",
+    "tags": [
+      "lift access",
+      "downhill",
+      "festival"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/2017-05-25_Bikepark_Winterberg_Slopestyle.jpg/960px-2017-05-25_Bikepark_Winterberg_Slopestyle.jpg",
+    "imageCredit": "Fantaglobe11",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2017-05-25_Bikepark_Winterberg_Slopestyle.jpg"
+  },
+  {
+    "id": "deister",
+    "name": "Deister",
+    "type": "free",
+    "country": "Germany",
+    "address": "Wennigsen, near Hannover, Lower Saxony",
+    "lat": 52.2762744,
+    "lng": 9.5671846,
+    "website": "https://www.trailforks.com/region/deister-hannover/",
+    "description": "A ridge of natural forest trails 30km from Hannover, built and ridden by the local scene for decades — reachable by train from the city.",
+    "tags": [
+      "natural trails",
+      "free access",
+      "volunteer-maintained"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/View_of_the_windmills_in_Deister_near_Springe.jpg/960px-View_of_the_windmills_in_Deister_near_Springe.jpg",
+    "imageCredit": "Badhan.kv",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:View_of_the_windmills_in_Deister_near_Springe.jpg"
+  },
+  {
+    "id": "leogang",
+    "name": "Bikepark Leogang",
+    "type": "paid",
+    "country": "Austria",
+    "address": "Saalfelden-Leogang, Salzburg",
+    "lat": 47.4386347,
+    "lng": 12.759888,
+    "website": "https://bikepark.saalfelden-leogang.com/en",
+    "description": "Over 120km of lines across seven mountains linked by nine cable cars — one of the biggest bike regions in the Alps.",
+    "tags": [
+      "lift access",
+      "downhill",
+      "enduro"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/AUT_%E2%80%94_Land_Salzburg_%E2%80%94_Bezirk_Zell_am_See_%E2%80%94_Leogang_%E2%80%94_H%C3%BCtten_39_%28Asitzbahn_I_Talstation_%C2%B7_MTB-Parcours_%C2%B7Hotels_%29_2023-09-10_Mattes.jpg/960px-AUT_%E2%80%94_Land_Salzburg_%E2%80%94_Bezirk_Zell_am_See_%E2%80%94_Leogang_%E2%80%94_H%C3%BCtten_39_%28Asitzbahn_I_Talstation_%C2%B7_MTB-Parcours_%C2%B7Hotels_%29_2023-09-10_Mattes.jpg",
+    "imageCredit": "User:Mateus2019",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:AUT_%E2%80%94_Land_Salzburg_%E2%80%94_Bezirk_Zell_am_See_%E2%80%94_Leogang_%E2%80%94_H%C3%BCtten_39_(Asitzbahn_I_Talstation_%C2%B7_MTB-Parcours_%C2%B7Hotels_)_2023-09-10_Mattes.jpg"
+  },
+  {
+    "id": "hafjell",
+    "name": "Hafjell Bike Park",
+    "type": "paid",
+    "country": "Norway",
+    "address": "Øyer, near Lillehammer",
+    "lat": 61.2296722,
+    "lng": 10.5269539,
+    "website": "https://www.hafjellresort.no/en/hafjell-bike-park",
+    "description": "Norway's leading lift-accessed bike park — 17 trails over 25km, and host of the 2014 UCI MTB World Championships.",
+    "tags": [
+      "lift access",
+      "downhill",
+      "World Championships"
+    ]
+  },
+  {
+    "id": "are-bike-park",
+    "name": "Åre Bike Park",
+    "type": "paid",
+    "country": "Sweden",
+    "address": "Åre, Jämtland",
+    "lat": 63.4010888,
+    "lng": 13.0822241,
+    "website": "https://aresweden.com/en/are-bike-park/",
+    "description": "Scandinavia's largest bike park, with 40 trails and lift-borne downhill regularly ranked among the world's best.",
+    "tags": [
+      "lift access",
+      "downhill"
+    ]
+  },
+  {
+    "id": "ruka-bike-park",
+    "name": "Ruka Bike Park",
+    "type": "paid",
+    "country": "Finland",
+    "address": "Kuusamo, Lapland",
+    "lat": 66.1655532,
+    "lng": 29.1514909,
+    "website": "https://www.ruka.fi/en/cycling/ruka-bike-park",
+    "description": "The most diverse bike park in northern Finland, reached by four lifts including a gondola — named Bike Park of the Year in 2023.",
+    "tags": [
+      "lift access",
+      "downhill"
+    ]
+  },
+  {
+    "id": "collserola",
+    "name": "Collserola Natural Park",
+    "type": "free",
+    "country": "Spain",
+    "address": "Barcelona, Catalonia",
+    "lat": 41.4347985,
+    "lng": 2.1164083,
+    "website": "https://parcnaturalcollserola.cat/en/",
+    "description": "8,000+ hectares of Mediterranean hill trails right on Barcelona's doorstep, free to ride on the marked path network (downhill-specific bikes are restricted).",
+    "tags": [
+      "natural trails",
+      "free access",
+      "urban-adjacent"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Masia_a_Collserola_prop_de_les_Planes_-_20200927_184958.jpg/960px-Masia_a_Collserola_prop_de_les_Planes_-_20200927_184958.jpg",
+    "imageCredit": "pere prlpz",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Masia_a_Collserola_prop_de_les_Planes_-_20200927_184958.jpg"
+  },
+  {
+    "id": "spicak",
+    "name": "Bikepark Špičák",
+    "type": "paid",
+    "country": "Czech Republic",
+    "address": "Železná Ruda, Plzeň Region",
+    "lat": 49.1425615,
+    "lng": 13.2546552,
+    "website": "https://sumava.spicak.cz/en/",
+    "description": "The oldest and biggest bike park in Czechia, 5km from the German border, with a skills centre and the technical Struggle downhill course.",
+    "tags": [
+      "lift access",
+      "downhill"
+    ]
+  },
+  {
+    "id": "kranjska-gora",
+    "name": "Bike Park Kranjska Gora",
+    "type": "paid",
+    "country": "Slovenia",
+    "address": "Kranjska Gora, Upper Carniola",
+    "lat": 46.4502123,
+    "lng": 13.8434055,
+    "website": "https://kranjska-gora.si/en/activities/bike-park-kranjska-gora",
+    "description": "Slovenia's original bike park, opened in 2004, with nearly 20km of trails near the Italian and Austrian borders.",
+    "tags": [
+      "lift access",
+      "downhill"
+    ]
+  },
+  {
+    "id": "szczyrk",
+    "name": "Szczyrk Bike Park by Trek",
+    "type": "paid",
+    "country": "Poland",
+    "address": "Szczyrk, Silesia",
+    "lat": 49.7165976,
+    "lng": 19.0254613,
+    "website": "https://www.szczyrkowski.pl/en/bikes",
+    "description": "One of Poland's largest bike parks — 16km of enduro trails reached by gondola or chairlift, graded blue to black.",
+    "tags": [
+      "lift access",
+      "enduro"
+    ]
+  },
+  {
+    "id": "ballyhoura",
+    "name": "Ballyhoura Mountain Bike Trails",
+    "type": "free",
+    "country": "Ireland",
+    "address": "Ardpatrick, County Limerick",
+    "lat": 52.3412838,
+    "lng": -8.5254819,
+    "website": "https://visitballyhoura.com/explore/ballyhoura-mountain-biking",
+    "description": "Ireland's largest trail network — 98km of forest road and singletrack from blue loops to the 51km black-grade Castlepook loop.",
+    "tags": [
+      "waymarked",
+      "free access",
+      "XC"
+    ]
+  },
+  {
+    "id": "ticknock",
+    "name": "Ticknock",
+    "type": "free",
+    "country": "Ireland",
+    "address": "Dublin Mountains, County Dublin",
+    "lat": 53.2530973,
+    "lng": -6.2425605,
+    "website": "https://www.dublinmountains.ie/recreation_sites/ticknock_mtb_trails/",
+    "description": "Purpose-built red and black singletrack in the Dublin Mountains, free to ride with views over the city and bay, 30 minutes from the centre.",
+    "tags": [
+      "singletrack",
+      "free access",
+      "urban-adjacent"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Ticknock%2C_County_Dublin_-_geograph.org.uk_-_1789519.jpg/960px-Ticknock%2C_County_Dublin_-_geograph.org.uk_-_1789519.jpg",
+    "imageCredit": "Sarah777",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Ticknock,_County_Dublin_-_geograph.org.uk_-_1789519.jpg"
+  },
+  {
+    "id": "ben-shemen",
+    "name": "Ben Shemen Forest",
+    "type": "free",
+    "country": "Israel",
+    "address": "Between Tel Aviv and Jerusalem, Central District",
+    "lat": 31.9359468,
+    "lng": 34.9597983,
+    "website": "https://www.kkl-jnf.org/tourism-and-recreation/forests-and-parks/ben-shemen-forest/",
+    "description": "Central Israel's biggest riding destination — around 65km of waymarked singletrack including the popular Hertzl and Anava loops.",
+    "tags": [
+      "waymarked",
+      "free access",
+      "singletrack"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Israel_Ben_Shemen_Forest_%288115567667%29.jpg/960px-Israel_Ben_Shemen_Forest_%288115567667%29.jpg",
+    "imageCredit": "StateofIsrael",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Israel_Ben_Shemen_Forest_(8115567667).jpg"
+  },
+  {
+    "id": "nevados-chillan",
+    "name": "Bike Park Nevados de Chillán",
+    "type": "paid",
+    "country": "Chile",
+    "address": "Las Trancas, Ñuble Region",
+    "lat": -36.9147924,
+    "lng": -71.495698,
+    "website": "https://www.nevadosdechillan.com/bike-park",
+    "description": "A year-round bike park in the Chilean Andes with trails for all levels against a backdrop of volcanoes.",
+    "tags": [
+      "lift access",
+      "downhill"
+    ]
+  },
+  {
+    "id": "vam-berg",
+    "name": "Bikepark VAM-berg",
+    "type": "free",
+    "country": "Netherlands",
+    "address": "Wijster, Drenthe",
+    "lat": 52.8148592,
+    "lng": 6.5163531,
+    "website": "https://www.mtbroutes.nl/bikepark/bikepark-vam-berg",
+    "description": "A bike park built into an old landfill hill, the highest point in Drenthe — a 10km route with a rock garden, boardwalk and floating bridge, aimed mainly at younger and newer riders.",
+    "tags": [
+      "family-friendly",
+      "free access",
+      "north shore"
+    ]
+  },
+  {
+    "id": "mont-sainte-anne",
+    "name": "Mont-Sainte-Anne Bike Park",
+    "type": "paid",
+    "country": "Canada",
+    "address": "Beaupré, Quebec",
+    "lat": 47.043926,
+    "lng": -70.892029,
+    "website": "https://mont-sainte-anne.com/en/interactive-trail-map/",
+    "description": "A World Cup and World Championship venue with 28km of downhill trails and the largest cross-country network in eastern Canada.",
+    "tags": [
+      "lift access",
+      "downhill",
+      "World Cup"
+    ]
+  },
+  {
+    "id": "bentonville",
+    "name": "Bentonville Trails (Slaughter Pen)",
+    "type": "free",
+    "country": "United States",
+    "address": "Bentonville, Arkansas",
+    "lat": 36.3728608,
+    "lng": -94.208787,
+    "website": "https://www.visitbentonville.com/bike/",
+    "description": "An IMBA Ride Center with 80+ miles of free trails through town, anchored by the Slaughter Pen system — the heart of Northwest Arkansas's trail scene.",
+    "tags": [
+      "free access",
+      "IMBA ride center",
+      "urban-adjacent"
+    ]
+  },
+  {
+    "id": "pisgah",
+    "name": "Pisgah National Forest",
+    "type": "free",
+    "country": "United States",
+    "address": "Pisgah Forest, North Carolina",
+    "lat": 35.2723358,
+    "lng": -82.7062357,
+    "website": "https://www.fs.usda.gov/r08/northcarolina/recreation/pisgah-ranger-district-pisgah-national-forest",
+    "description": "Old-school, technical singletrack across 500,000 acres of national forest — legendary among East Coast riders, free to ride on public land.",
+    "tags": [
+      "natural trails",
+      "technical",
+      "free access"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Pisgah_National_Forest%2C_North_Carolina_%286119977563%29.jpg/960px-Pisgah_National_Forest%2C_North_Carolina_%286119977563%29.jpg",
+    "imageCredit": "Ken Lund from Reno, Nevada, USA",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Pisgah_National_Forest,_North_Carolina_(6119977563).jpg"
+  },
+  {
+    "id": "fruita-kokopelli",
+    "name": "Fruita / Kokopelli Trails",
+    "type": "free",
+    "country": "United States",
+    "address": "Fruita, Colorado",
+    "lat": 39.1588826,
+    "lng": -108.7336414,
+    "website": "https://www.blm.gov/programs/recreation/mountainbike/fruitatrails",
+    "description": "Scenic desert singletrack above the Colorado River on BLM land, from the beginner-friendly Rustler's Loop to more technical rides — free to ride.",
+    "tags": [
+      "desert",
+      "free access",
+      "BLM land"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/18_Road_and_Kokopelli_Loops_Trails_in_Colorado_%2820939243215%29.jpg/960px-18_Road_and_Kokopelli_Loops_Trails_in_Colorado_%2820939243215%29.jpg",
+    "imageCredit": "mypubliclands",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:18_Road_and_Kokopelli_Loops_Trails_in_Colorado_(20939243215).jpg"
+  },
+  {
+    "id": "downieville",
+    "name": "Downieville Downhill",
+    "type": "free",
+    "country": "United States",
+    "address": "Downieville, California",
+    "lat": 39.5708445,
+    "lng": -120.821192,
+    "website": "https://www.discoverdownieville.com/things-to-do",
+    "description": "A legendary 5,000ft, 15-mile descent through the Sierra Buttes on public trail — free to ride, with paid shuttle services available to run riders back to the top.",
+    "tags": [
+      "natural trails",
+      "shuttle available",
+      "free access"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Sierra_County_Courthouse._Downieville%2C_California_2.jpg/960px-Sierra_County_Courthouse._Downieville%2C_California_2.jpg",
+    "imageCredit": "Ken Lund",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Sierra_County_Courthouse._Downieville,_California_2.jpg"
+  }
+]

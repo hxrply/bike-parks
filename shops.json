@@ -1,0 +1,72 @@
+[
+  {
+    "category": "Bikes, parts & clothing",
+    "shops": [
+      {
+        "name": "Evans Cycles",
+        "website": "https://www.evanscycles.com/",
+        "region": "UK",
+        "description": "The UK's largest bike retailer — bikes, parts, clothing and servicing, with click & collect from stores nationwide."
+      },
+      {
+        "name": "Wiggle",
+        "website": "https://www.wiggle.com/",
+        "region": "UK / worldwide shipping",
+        "description": "Huge range of bikes, components, clothing and accessories, with international delivery."
+      },
+      {
+        "name": "Tredz",
+        "website": "https://www.tredz.co.uk/",
+        "region": "UK",
+        "description": "Online bike specialist with a big range of complete MTBs and 0% finance options."
+      },
+      {
+        "name": "Merlin Cycles",
+        "website": "https://www.merlincycles.com/",
+        "region": "UK / worldwide shipping",
+        "description": "Competitively priced bikes, components and clothing, shipped worldwide."
+      },
+      {
+        "name": "Leisure Lakes Bikes",
+        "website": "https://www.leisurelakesbikes.com/",
+        "region": "UK",
+        "description": "UK mountain bike specialist with strong MTB and gravity brand ranges."
+      },
+      {
+        "name": "Jenson USA",
+        "website": "https://www.jensonusa.com/",
+        "region": "USA / worldwide shipping",
+        "description": "Long-running US online bike shop covering mountain, road and gravel, since 1996."
+      }
+    ]
+  },
+  {
+    "category": "Protective gear & apparel brands",
+    "shops": [
+      {
+        "name": "Fox Racing",
+        "website": "https://www.foxracing.com/",
+        "region": "Global",
+        "description": "Helmets, body armour and riding apparel from one of the biggest names in MTB gravity gear."
+      },
+      {
+        "name": "Troy Lee Designs",
+        "website": "https://www.troyleedesigns.com/",
+        "region": "Global",
+        "description": "Premium helmets and protective gear known for standout graphics and race pedigree."
+      },
+      {
+        "name": "100%",
+        "website": "https://www.ride100percent.com/",
+        "region": "Global",
+        "description": "Goggles, gloves and knee/elbow protection built for gravity and enduro riding."
+      },
+      {
+        "name": "POC",
+        "website": "https://www.pocsports.com/",
+        "region": "Global",
+        "description": "Swedish safety-focused brand with a clean, minimalist take on helmets and body armour."
+      }
+    ]
+  }
+]
